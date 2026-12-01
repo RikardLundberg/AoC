@@ -133,7 +133,7 @@ namespace AoC.ViewModels
                 if (!Directory.Exists(dir))
                     Directory.CreateDirectory(dir);
 
-                var cookie = "53616c7465645f5fc41ee935a6590ffbe717069a74472a1bbaa0313a2a6386a7c1e277fb46cc99394c8d6160bb3d0e16ee6563409f743f29b8c6d772853e688f";
+                var cookie = "53616c7465645f5f11723aabfaeecac2fa68a6a6d2f1ea0859ace2f64fa201923cf83be3166b9f4072154bf3757f1995b0620ce28c4b2d1498aec0d3fd6f31f5";
                 var uri = new Uri("https://adventofcode.com");
                 var cookies = new CookieContainer();
                 cookies.Add(uri, new System.Net.Cookie("session", cookie));
