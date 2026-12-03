@@ -20,9 +20,13 @@
         <Label Content="Current Read: " HorizontalAlignment="Left" Margin="169,5,0,0" VerticalAlignment="Top" Width="84"/>
         <Label Content="{Binding ReadFileDate}" HorizontalAlignment="Left" Margin="247,5,0,0" VerticalAlignment="Top"/>
         <Label Content="Result: " HorizontalAlignment="Left" Margin="169,31,0,0" VerticalAlignment="Top" Width="49"/>
-        <Label Content="{Binding ResultString}" HorizontalAlignment="Left" Margin="212,31,0,0" VerticalAlignment="Top"/>
-        <Label Content="Time Elapsed: " HorizontalAlignment="Left" Margin="169,57,0,0" VerticalAlignment="Top" Width="84"/>
-        <Label Content="{Binding TimeElapsed}" HorizontalAlignment="Left" Margin="247,57,0,0" VerticalAlignment="Top"/>
+        <Label HorizontalAlignment="Left" Margin="212,31,0,0" VerticalAlignment="Top">
+            <Label.Content>
+                <AccessText TextWrapping="Wrap" Text="{Binding ResultString}" />
+            </Label.Content>
+        </Label>
+        <Label Content="Time Elapsed: " HorizontalAlignment="Left" Margin="169,152,0,0" VerticalAlignment="Top" Width="84"/>
+        <Label Content="{Binding TimeElapsed}" HorizontalAlignment="Left" Margin="247,152,0,0" VerticalAlignment="Top"/>
         <CheckBox Content="Second Star" IsChecked="{Binding SecondStarChecked}" HorizontalAlignment="Left" Margin="10,152,0,0" VerticalAlignment="Top"/>
 
     </Grid>
