@@ -4,6 +4,7 @@
     {
         public int X { get; }
         public int Y { get; }
+        public string Name { get; set; }
         public List<GridVertex> Neighbors { get; } = new();
         public GridVertex(int x, int y)
         {
